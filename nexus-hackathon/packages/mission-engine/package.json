@@ -1,0 +1,9 @@
+{
+  "name": "@nexus/mission-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@nexus/shared": "workspace:*" },
+  "devDependencies": { "vitest": "^3.2.4" },
+  "scripts": { "test": "vitest run" }
+}

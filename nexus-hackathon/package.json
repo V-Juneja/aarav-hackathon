@@ -1,0 +1,13 @@
+{
+  "name": "nexus-local",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @nexus/server --filter @nexus/web dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "reset": "pnpm --filter @nexus/server reset",
+    "start": "pnpm --filter @nexus/server start"
+  }
+}
